@@ -1,0 +1,22 @@
+{
+  "name": "whatworks",
+  "version": "0.1.0",
+  "description": "Set up WhatWorks MCP and versioned notes for Codex and Claude Code",
+  "type": "module",
+  "bin": {
+    "whatworks": "./whatworks.mjs"
+  },
+  "files": [
+    "whatworks.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "author": "WhatWorks",
+  "homepage": "https://whatworks.dev",
+  "contact": "info@whatworks.dev",
+  "repository": "https://github.com/whatworksdev/cli"
+}
